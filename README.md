@@ -19,6 +19,6 @@ Here are some of the websites I have built:
 - [Autumn Family Dentistry](https://www.autumnfamilydentistry.com/)
 
 ## Contact
-- **Email:** Jenestama@gmail.com  
+- **Email:** Jenestama2@gmail.com  
 - **Mobile:** +63 999 852 7449
 - **Portfolio:** [https://JenEstama.github.io](https://JenEstama.github.io)
